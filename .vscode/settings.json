@@ -1,0 +1,21 @@
+{
+    "files.associations": {
+        "*.java": "java",
+        "mystr.h": "c",
+        "asset.h": "c",
+        "asset_cache.h": "c",
+        "sdl_wrapper.h": "c",
+        "list.h": "c",
+        "time.h": "c",
+        "stdlib.h": "c",
+        "stddef.h": "c",
+        "math.h": "c",
+        "stdio.h": "c",
+        "leaderboard.h": "c",
+        "assert.h": "c",
+        "collision.h": "c",
+        "databse.h": "c",
+        "float.h": "c",
+        "database.h": "c"
+    }
+}
